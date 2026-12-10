@@ -1,0 +1,79 @@
+style={{
+          backgroundImage: 'url(https://images.unsplash.com/photo-1619059558110-c45be64b73ae?q=80&w=2574&auto=format&fit=crop)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}
+
+{
+                icon: 'ri-flashlight-fill',
+                color: 'from-blue-500 to-indigo-600',
+                title: 'Lightning Fast',
+                desc: 'Drivers near you get matched in seconds. Average wait time under 5 minutes.'
+              },
+              {
+                icon: 'ri-shield-check-fill',
+                color: 'from-green-500 to-emerald-600',
+                title: 'Always Safe',
+                desc: 'Real-time GPS tracking, verified drivers, and 24/7 emergency support.'
+              },
+              {
+                icon: 'ri-money-rupee-circle-fill',
+                color: 'from-yellow-500 to-orange-500',
+                title: 'Best Fares',
+                desc: 'Upfront pricing with no surge surprises. Choose from RideX Go, Moto, or Auto.'
+              }
+
+{ icon: 'ri-money-rupee-circle-fill', label: 'Cash', sub: 'Pay driver directly', color: 'text-green-500', active: true },
+                                { icon: 'ri-bank-card-fill', label: 'Card', sub: 'Coming soon', color: 'text-blue-500', disabled: true },
+                                { icon: 'ri-wallet-3-fill', label: 'UPI / Wallet', sub: 'Coming soon', color: 'text-purple-500', disabled: true },
+
+    const vehicles = [
+        {
+            key: 'car',
+            name: 'RideX Go',
+            capacity: 4,
+            eta: '2 min',
+            desc: 'Affordable, compact rides',
+            img: 'https://cdn-icons-png.flaticon.com/512/3202/3202003.png',
+        },
+        {
+            key: 'moto',
+            name: 'Moto',
+            capacity: 1,
+            eta: '3 min',
+            desc: 'Affordable motorcycle rides',
+            img: 'https://cdn-icons-png.flaticon.com/512/3097/3097136.png',
+        },
+        {
+            key: 'auto',
+            name: 'RideX Auto',
+            capacity: 3,
+            eta: '3 min',
+            desc: 'Affordable auto rides',
+            img: 'https://cdn-icons-png.flaticon.com/512/1048/1048313.png',
+        },
+    ]
+
+ const vehicleImages = {
+        car: 'https://cdn-icons-png.flaticon.com/512/3202/3202003.png',
+        moto: 'https://cdn-icons-png.flaticon.com/512/3097/3097136.png',
+        auto: 'https://cdn-icons-png.flaticon.com/512/1048/1048313.png',
+    }
+
+ <img
+                        className='h-12 w-12 rounded-full object-cover border-2 border-yellow-400'
+                        src='https://i.pinimg.com/236x/af/26/28/af26280b0ca305be47df0b799ed1b12b.jpg'
+                        alt='rider'
+                    />
+
+ const htmlContent = `
+        <div style="font-family: Arial, sans-serif; max-width: 500px; margin: 0 auto; padding: 20px; border: 1px solid #e0e0e0; rounded: 12px;">
+            <h2 style="color: #000000; margin-bottom: 10px;">Uber Clone</h2>
+            <p style="color: #555555;">Hello ${userName || 'User'},</p>
+            <p style="color: #555555;">You requested to reset your password. Use the following 6-digit OTP code to complete your password reset:</p>
+            <div style="background-color: #f4f4f4; padding: 15px; text-align: center; border-radius: 8px; margin: 20px 0;">
+                <span style="font-size: 32px; font-weight: bold; letter-spacing: 6px; color: #000000;">${otp}</span>
+            </div>
+            <p style="color: #777777; font-size: 12px;">This OTP is valid for 15 minutes. If you did not request a password reset, please ignore this email.</p>
+        </div>
+    `;
